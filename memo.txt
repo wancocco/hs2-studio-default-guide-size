@@ -1,0 +1,28 @@
+利用規約原文
+
+- 本プラグインの改変を禁止します
+- 本プラグインの販売を禁止します
+- 本プラグインを導入したStudioNEOによって制作された作品を販売することは禁止しません
+- 本プラグインを再配布する場合には作者のクレジット表記が必須です
+- 本プラグインを使用した結果生じた、いかなる損害、損失、または傷害について、私たちは一切の責任を負いません。
+
+
+
+[投稿文]
+
+こんにちは。プラグインの作成に挑戦してみました。
+
+このプラグインはStudioNEOで私を悩ませている小さな問題を解消するために作りました。
+
+それはIKのターゲットとFKのボーン（総称してガイドオブジェクトと呼ばれているようです）を操作しやすい大きさに調整しても、シーンをロードする度にもとに戻ってしまうという問題です。
+
+
+このプラグインは、F1メニューにガイドのデフォルト値の設定を追加します。
+
+
+
+Hello. I tried my hand at creating a plugin.
+I made this plugin to solve a small issue in StudioNEO that has been bothering me.
+It's the issue where even if you resize IK targets and FK bones (collectively referred to as guide objects, it seems) to a size that's easier to manipulate, they reset to their original size every time you load a scene.
+
+This plugin adds default guide settings to the F1 menu.

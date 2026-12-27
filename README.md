@@ -27,7 +27,11 @@ Existing characters in the currently open scene are not affected.
 
 ## License
 
-- Modifying this plugin is prohibited.
-- Selling this plugin is prohibited.
-- Selling works created with StudioNEOV2 using this plugin is permitted.
-- Credit to the author is required when redistributing this plugin.
+- Modification of this plugin is prohibited.
+- Sale of this plugin is prohibited.
+- Sale of works created using StudioNEOV2 with this plugin installed is permitted.
+- Redistribution of this plugin requires proper credit to the author.
+
+## Disclaimer
+
+I accept no responsibility or liability for any damages, losses, or injuries resulting from the use of this plugin.
