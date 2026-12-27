@@ -9,6 +9,11 @@ wncc24
 
 A BepInEx5 plugin that changes the default size of FK and IK guides from the F1 menu.
 
+## Requirements
+
+- BepInEx 5
+- BepInEx.ConfigurationManager
+
 ## Installation
 
 1. Extract the ZIP file.
