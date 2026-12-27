@@ -22,7 +22,7 @@ A BepInEx5 plugin that changes the default size of FK and IK guides from the F1 
 ## Usage
 
 Open the F1 menu and use the sliders under "Studio Default Guide Size" to adjust the size of the FK and IK guides.
-These values will be used as the default guide sizes for newly added characters and loaded scenes.
+These values will be used as the default guide sizes for newly added characters and newly loaded scenes.
 Existing characters in the currently open scene are not affected.
 
 ## License

@@ -32,7 +32,7 @@ namespace HS2_StudioDefaultGuideSize
         private ConfigEntry<float> BindSize(string key)
         {
             return Config.Bind("Size", key, DefaultSize,
-                new ConfigDescription("Default size of the " + key + " guides when a scene is loaded", new AcceptableValueRange<float>(MinSize, MaxSize)));
+                new ConfigDescription("Default size of the " + key + " guides for newly added characters and newly loaded scenes", new AcceptableValueRange<float>(MinSize, MaxSize)));
         }
     }
 }
