@@ -29,7 +29,7 @@ Existing characters in the currently open scene are not affected.
 
 - Modification of this plugin is prohibited.
 - Sale of this plugin is prohibited.
-- Sale of works created using StudioNEOV2 with this plugin installed is permitted.
+- Sale of works created using this plugin is permitted.
 - Redistribution of this plugin requires proper credit to the author.
 
 ## Disclaimer
